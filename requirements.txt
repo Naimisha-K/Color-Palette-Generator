@@ -3,5 +3,6 @@ Flask-Login
 Flask-SQLAlchemy
 Werkzeug
 Pillow
-colorthief
 requests
+numpy
+scikit-learn
